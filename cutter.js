@@ -116,6 +116,8 @@ window.Cutter = (() => {
     for (let i = 0; i < n; i++) { const d = Math.hypot(((i % w) - cx) / rx, (((i / w) | 0) - cy) / ry); prior[i] = bx ? 0.9 - 1.3 * d * d : 1.6 - 3.4 * d * d; }
     const sc = inI.map((i) => nb[i] + prior[i] * 2).sort((a, b) => a - b), th = Math.max(sc[Math.floor(sc.length * (bx ? 0.45 : 0.6))] || 0, 0);
     let fgI = inI.filter((i) => nb[i] + prior[i] * 2 >= th && hard[i] !== 2);
+    // 붓질은 가까운 곳에만 영향을 준다: 멀리 떨어진 픽셀은 붓질 전 결과 쪽으로 끌어당긴다
+    if (hints && hints.some((v) => v)) { const was = segment(img, { box, fillHoles, single }).mask, far = edt(hints.map((v) => (v ? 1 : 0)), w, h), m = Math.min(w, h); for (let i = 0; i < n; i++) { const q = Math.max(0, Math.min(1, (far[i] / m - 0.12) / 0.14)); prior[i] += (was[i] - 0.5) * 14 * q; } }
     const x = new Float32Array(n), p = new Float32Array(n);
     for (let r = 0; r < 3; r++) {
       if (hints) for (let i = 0; i < n; i++) { if (hints[i] === 1) for (let k = 0; k < 3; k++) fgI.push(i); if (hints[i] === 2) for (let k = 0; k < 3; k++) bgI.push(i); }

@@ -71,7 +71,7 @@ function compute(s) {
   else { const seg = Cutter.segment(Cutter.pixels(s.small), { box: s.box, hints: s.hints, fillHoles: s.holes }); a = Cutter.refine(seg, im); Cutter.decontaminate(d, a, W, H); if (real) for (let i = 0; i < a.length; i++) a[i] = Math.min(a[i], im.data[i * 4 + 3] || 0); }
   let x0 = W, y0 = H, x1 = 0, y1 = 0, n = 0; for (let y = 0, i = 0; y < H; y++) for (let x = 0; x < W; x++, i++) { d[i * 4 + 3] = a[i]; if (a[i] > 24) { n++; if (x < x0) x0 = x; if (x > x1) x1 = x; if (y < y0) y0 = y; if (y > y1) y1 = y; } }
   s.cover = n / (W * H); if (n < 80) { x0 = y0 = 0; x1 = W - 1; y1 = H - 1; s.failed = true; for (let i = 3; i < d.length; i += 4) d[i] = 255; } else s.failed = false;
-  const full = Cutter.canvas(W, H); full.getContext("2d").putImageData(im, 0, 0); const cut = Cutter.canvas(x1 - x0 + 1, y1 - y0 + 1); cut.getContext("2d").drawImage(full, -x0, -y0); s.full = full; s.cut = cut; shape(s);
+  const full = Cutter.canvas(W, H); full.getContext("2d").putImageData(im, 0, 0); const cut = Cutter.canvas(x1 - x0 + 1, y1 - y0 + 1); cut.getContext("2d").drawImage(full, -x0, -y0); s.full = full; s.veil = null; s.cut = cut; shape(s);
 }
 async function recut(s) { await busy("cutting", () => compute(s)); if (s.failed) toast(t("noCut")); state.plan = null; dirty = true; syncUI(); }
 /** 모양·크기·문구가 바뀌면 칼선을 다시 만든다 */
