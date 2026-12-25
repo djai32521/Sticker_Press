@@ -1,0 +1,50 @@
+window.I18N = {
+  ko: {
+    appName: "스티커 프레스", stCut: "사진 따기", stSticker: "스티커", stSheet: "인쇄 시트", apiKey: "API 키", demoBadge: "데모 · AI 응답은 사전 준비된 예시",
+    addPhoto: "사진 넣기", samples: "예시 그림", emptyT: "사진을 여기에 놓으세요", emptyP: "배경을 따서 스티커로 만들고, 300DPI 인쇄 시트에 촘촘히 앉혀 드립니다. 따기부터 시트까지 전부 이 브라우저 안에서 처리해요.", choose: "사진 고르기", trySample: "예시 그림으로 해 보기",
+    cutT: "피사체 따기", tKeep: "살리기", tErase: "지우기", tBox: "상자", hKeep: "빠진 부분을 슥 칠하면 살아납니다.", hErase: "남아 있는 배경을 칠하면 비슷한 색까지 함께 지워집니다.", hBox: "피사체를 감싸는 상자를 끌어 그리면 그 안에서만 찾습니다.",
+    brush: "붓 크기", undo: "되돌리기", recut: "처음부터 다시", holes: "안쪽 구멍 메우기", whole: "배경째로 쓰기 (따지 않음)",
+    aiCutT: "Gemini에게 맡기기", aiCutP: "사진을 보고 피사체 위치를 잡아 다시 따고, 이름·문구·테두리 색·크기를 제안합니다.", aiCutB: "사진 분석하기", reT: "일러스트로 다시 그리기 (API 키 필요)", reFlat: "플랫 일러스트", reCrayon: "크레용 그림", reClay: "점토 인형", reB: "다시 그리기", toSticker: "스티커로 만들기",
+    stT: "스티커 모양", shDie: "모양대로", shCircle: "원형", shRound: "둥근 사각", size: "긴 변", border: "테두리", bcolor: "테두리 색", capL: "문구", capPh: "비워 두면 글자 없음", finT: "표면 미리보기", fGloss: "유광", fMatte: "무광", fHolo: "홀로그램", fGlitter: "글리터", finP: "화면에서만 보이는 효과입니다. 실제로 내려면 해당 용지에 인쇄하세요.", peel: "벗겨 보기", dlSticker: "투명 PNG 저장", toSheet: "인쇄 시트에 앉히기",
+    shT: "인쇄 시트", fill: "남는 자리도 채우기", rotate: "돌려서 끼워 맞추기", cutline: "칼선 표시", ruler: "50mm 확인 자 넣기", gap: "간격", aiShT: "말로 시트 짜기", planPh: "예: 다이어리용으로 작은 것 위주, A5", planB: "짜기", expT: "내보내기", xSvg: "칼선 SVG",
+    foot: "사진은 이 브라우저 안에서만 처리됩니다. AI 기능을 누를 때만 해당 사진이 Google Gemini API로 전송되고, API 키는 localStorage에만 저장됩니다.",
+    keyTitle: "Gemini API 키 설정", keyHelp: "Google AI Studio(aistudio.google.com)의 Get API key에서 발급합니다. 키가 없어도 따기·스티커·인쇄 시트는 모두 됩니다.", model: "모델", mNeon: "gemini-4-neon — 기본 · 빠름", mCarbon: "gemini-4-carbon — 최고 성능", mHelium: "gemini-helium — 가벼움", mCustom: "직접 입력…", cancel: "취소", save: "저장", saved: "저장했습니다",
+    cutting: "따는 중", placing: "앉히는 중", asking: "Gemini가 보는 중", drawing: "다시 그리는 중", exporting: "300DPI로 굽는 중",
+    needKey: "이 기능은 API 키가 필요합니다", demoOnly: "데모의 AI 응답은 예시 그림에만 준비되어 있습니다", fail: "실패했습니다", noCut: "피사체를 찾지 못했습니다. 상자로 감싸거나 '살리기'로 칠해 주세요", badFile: "이 파일은 이미지로 열 수 없습니다",
+    cutCap: "피사체 {p}% · 원본 {w}×{h}px", stCap: "{w} × {h} mm · 인쇄 {pw}×{ph}px · 사진 원본 해상도 {d}DPI", lowRes: " — 300보다 낮아 흐릴 수 있어요", dragPeel: "모서리를 잡아끌면 벗겨집니다",
+    shCap: "{n} · {w}×{h}mm · {pw}×{ph}px · {c}장 · 용지 사용 {u}%", miss: " · {m}장은 자리가 없어 빠짐", expInfo: "PNG {pw}×{ph}px, 300DPI 정보 포함. 인쇄할 때 '실제 크기(100%)'로 두고 50mm 자를 재 보세요.", dlDone: "{f} 저장", empty: "먼저 사진을 넣어 주세요",
+    prepared: "사전 준비된 예시 응답입니다", why: "이유", applied: "적용했습니다", nth: "스티커 {n}", mm: "mm",
+    planChips: ["다이어리용으로 작은 것 위주, A5", "노트북에 붙일 큰 것 2장, 나머지는 작게", "4×6 카드 한 장에 하나씩 전부"], langName: "한국어",
+  },
+  en: {
+    appName: "Sticker Press", stCut: "Cut out", stSticker: "Sticker", stSheet: "Print sheet", apiKey: "API key", demoBadge: "Demo · AI replies are pre-made examples",
+    addPhoto: "Add photo", samples: "Examples", emptyT: "Drop a photo here", emptyP: "Cut out the subject, wrap it in a die-cut border, and nest it on a 300 DPI print sheet. It all runs inside this browser.", choose: "Choose a photo", trySample: "Try the example drawings",
+    cutT: "Cut out the subject", tKeep: "Keep", tErase: "Erase", tBox: "Box", hKeep: "Paint over missing parts to bring them back.", hErase: "Paint over leftover background; similar colours go with it.", hBox: "Drag a box around the subject to search only inside it.",
+    brush: "Brush", undo: "Undo", recut: "Start over", holes: "Fill inner holes", whole: "Keep the background (no cut)",
+    aiCutT: "Ask Gemini", aiCutP: "Finds the subject and re-cuts it, then suggests a name, captions, border colour and size.", aiCutB: "Analyse photo", reT: "Redraw as an illustration (API key)", reFlat: "Flat illustration", reCrayon: "Crayon drawing", reClay: "Clay figure", reB: "Redraw", toSticker: "Make the sticker",
+    stT: "Sticker shape", shDie: "Die-cut", shCircle: "Circle", shRound: "Rounded", size: "Long side", border: "Border", bcolor: "Colour", capL: "Caption", capPh: "Leave empty for none", finT: "Finish preview", fGloss: "Gloss", fMatte: "Matte", fHolo: "Holo", fGlitter: "Glitter", finP: "On-screen only. Print on the matching paper to get the real finish.", peel: "Peel it", dlSticker: "Transparent PNG", toSheet: "Place on a sheet",
+    shT: "Print sheet", fill: "Fill leftover space", rotate: "Rotate to fit", cutline: "Show cut lines", ruler: "Add 50 mm check ruler", gap: "Gap", aiShT: "Describe the sheet", planPh: "e.g. mostly small ones for a planner, A5", planB: "Plan", expT: "Export", xSvg: "Cut-line SVG",
+    foot: "Photos are processed in this browser only. A photo is sent to the Google Gemini API only when you press an AI button, and your API key stays in localStorage.",
+    keyTitle: "Gemini API key", keyHelp: "Create one at Google AI Studio (aistudio.google.com) → Get API key. Cutting, stickers and print sheets all work without a key.", model: "Model", mNeon: "gemini-4-neon — default, fast", mCarbon: "gemini-4-carbon — best quality", mHelium: "gemini-helium — light", mCustom: "Custom…", cancel: "Cancel", save: "Save", saved: "Saved",
+    cutting: "Cutting", placing: "Nesting", asking: "Gemini is looking", drawing: "Redrawing", exporting: "Rendering at 300 DPI",
+    needKey: "This feature needs an API key", demoOnly: "Demo AI replies exist only for the example drawings", fail: "Failed", noCut: "No subject found. Draw a box around it or paint with Keep", badFile: "This file can't be opened as an image",
+    cutCap: "Subject {p}% · source {w}×{h}px", stCap: "{w} × {h} mm · prints at {pw}×{ph}px · photo resolution {d} DPI", lowRes: " — under 300, may look soft", dragPeel: "Drag a corner to peel",
+    shCap: "{n} · {w}×{h}mm · {pw}×{ph}px · {c} stickers · {u}% used", miss: " · {m} did not fit", expInfo: "PNG {pw}×{ph}px with 300 DPI metadata. Print at 100% and measure the 50 mm ruler.", dlDone: "Saved {f}", empty: "Add a photo first",
+    prepared: "Pre-made example reply", why: "Why", applied: "Applied", nth: "Sticker {n}", mm: "mm",
+    planChips: ["Mostly small ones for a planner, A5", "Two big ones for a laptop, the rest small", "One of each on a 4×6 card"], langName: "English",
+  },
+};
+/* 데모 모드용 — 미리 만들어 둔 응답(실제 Gemini 응답과 같은 형식) */
+window.DEMO_CUT = {
+  cat: { box: [0.24, 0.12, 0.9, 0.93], color: "#ffffff", size: 55, ko: ["치즈 고양이", ["월요일 싫어", "간식 내놔", "냥모닝"], "밝은 털이 도드라지도록 흰 테두리를 골랐어요."], en: ["Ginger cat", ["Not today", "Snack time", "Good meowning"], "White keeps the warm fur bright."] },
+  van: { box: [0.12, 0.15, 0.92, 0.88], color: "#fff3c4", size: 65, ko: ["캠핑 밴", ["주말엔 출발", "길 위에서", "짐은 가볍게"], "가로로 긴 모양이라 조금 크게 잡았어요."], en: ["Camper van", ["Weekend mode", "On the road", "Pack light"], "It's wide, so it needs a bit more size."] },
+  donut: { box: [0.13, 0.13, 0.86, 0.86], color: "#ffffff", size: 45, ko: ["딸기 도넛", ["당 충전", "한 입만", "달다 달아"], "둥근 모양은 작아도 잘 보여요."], en: ["Berry donut", ["Sugar rush", "One bite", "So sweet"], "Round shapes read well when small."] },
+  cactus: { box: [0.24, 0.12, 0.73, 0.94], color: "#ffffff", size: 55, ko: ["꽃 선인장", ["물은 가끔만", "거리 두기", "잘 크는 중"], "가시와 꽃이 살도록 여백을 넉넉히 뒀어요."], en: ["Cactus pot", ["Water rarely", "Need space", "Still growing"], "Extra margin keeps the spines readable."] },
+  mushroom: { box: [0.13, 0.12, 0.87, 0.92], color: "#ffffff", size: 48, ko: ["숲 버섯", ["숲이 부른다", "쑥쑥", "비 온 다음 날"], "어두운 배경에서도 경계가 뚜렷해요."], en: ["Mushroom", ["Forest calls", "Grow on", "After the rain"], "The edge is crisp against the dark woods."] },
+  penguin: { box: [0.18, 0.12, 0.82, 0.93], color: "#bfe3f7", size: 50, ko: ["목도리 펭귄", ["춥지 않아", "뒤뚱뒤뚱", "겨울 담당"], "하늘색 테두리로 겨울 느낌을 냈어요."], en: ["Penguin", ["Not cold", "Waddle on", "Winter crew"], "A pale blue border keeps it wintry."] },
+};
+window.DEMO_PLAN = [
+  { paper: "a5", gap: 2, fill: true, sizes: [28, 32, 24, 28, 26, 26], counts: [3, 2, 3, 3, 3, 3], ko: "다이어리 칸에 들어가도록 24~32mm로 줄이고 A5에 골고루 담았어요.", en: "Shrunk to 24–32 mm so they fit planner boxes, spread evenly on A5." },
+  { paper: "a4", gap: 3, fill: true, sizes: [90, 95, 32, 34, 32, 32], counts: [1, 1, 3, 3, 3, 3], ko: "앞의 두 장은 노트북용으로 90mm 안팎, 나머지는 32mm로 틈을 채웠어요.", en: "The first two are about 90 mm for a laptop; the rest fill gaps at 32 mm." },
+  { paper: "p4x6", gap: 2, fill: false, sizes: [44, 46, 38, 42, 40, 42], counts: [1, 1, 1, 1, 1, 1], ko: "4×6 한 장에 여섯 가지를 하나씩, 겹치지 않는 가장 큰 쪽으로 맞췄어요.", en: "One of each on a 4×6 card, sized to fit without overlap." },
+];
